@@ -1,0 +1,12 @@
+# Zig build output
+.zig-cache/
+zig-out/
+dist/
+
+# Local client config and runtime logs
+eous/
+*.log
+
+# Local editor settings
+.idea/
+.vscode/
