@@ -49,9 +49,9 @@ zig build test
 
 > **声明：** 本项目由个人独立维护，**作者并非 ReversedRooms 成员**。
 
-连接偏移与注入机制参考自 **ReversedRooms** 与 **Xeon**（[remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel) · [CovenantOfDayat/thaumiel](https://git.xeondev.com/CovenantOfDayat/thaumiel)）。ReversedRooms 社区（Eous 使用问题请直接在本仓库提交 Issue）：
+连接偏移与注入机制参考自 **ReversedRooms** 与 **Xeon**（[cecilia/harp](https://git.xeondev.com/cecilia/harp) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)）。ReversedRooms 社区（Eous 使用问题请直接在本仓库提交 Issue）：
 
-- [Remielle Discord](https://remielle.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
+- [Cecilia Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
 ## 开源许可
 

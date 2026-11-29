@@ -49,9 +49,9 @@ GameDirectory/
 
 > **Note:** Eous is independently maintained. The author is **not** a member of or affiliated with ReversedRooms.
 
-Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel) · [CovenantOfDayat/thaumiel](https://git.xeondev.com/CovenantOfDayat/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
+Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([cecilia/harp](https://git.xeondev.com/cecilia/harp) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
 
-- [Remielle Discord](https://remielle.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
+- [Cecilia Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
 ## License
 
