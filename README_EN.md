@@ -2,17 +2,17 @@
 
 [简体中文](README.md) | English
 
-![version](https://img.shields.io/badge/version-0.2.0-blue)
+![version](https://img.shields.io/badge/version-0.2.1-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.0` (close-up / low-angle camera character dithering disabled by default), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
+Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.1` (close-up / low-angle camera character dithering disabled by default), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
 
 ## Download & Setup
 
-Download `Eous-0.2.0-win-x64.zip` from the **[Releases page](https://github.com/Antiony043/Eous/releases)** (already bundled with the Pyrois desktop archive).
+Download `Eous-0.2.1-win-x64.zip` from the **[Releases page](https://github.com/Antiony043/Eous/releases)** (already bundled with the Pyrois desktop archive).
 
 1. Extract `Eous.exe` and `Corona.dll` from the release archive.
-2. Copy both files into your `CNBetaWin3.5.0` game folder beside `ZenlessZoneZeroBeta.exe` (in the Pyrois desktop app, you can click **Install patch to game folder** instead).
+2. Copy both files into your `CNBetaWin3.5.1` game folder beside `ZenlessZoneZeroBeta.exe` (in the Pyrois desktop app, you can click **Install patch to game folder** instead).
 3. Start your local server ([Pyrois](https://github.com/Antiony043/Pyrois) or [Phaethon](https://github.com/Antiony043/Phaethon)) first.
 4. Run `Eous.exe` to launch the game (allow UAC elevation if prompted; run `Eous.exe --check` first if you want to verify client file hashes).
 
@@ -49,7 +49,7 @@ GameDirectory/
 
 > **Note:** Eous is independently maintained. The author is **not** a member of or affiliated with ReversedRooms.
 
-Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([cecilia/harp](https://git.xeondev.com/cecilia/harp) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
+Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([CovenantOfDayat/storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
 
 - [Cecilia Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
