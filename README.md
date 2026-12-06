@@ -5,7 +5,7 @@
 ![version](https://img.shields.io/badge/version-0.2.2-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），当前支持客户端版本 `CNBetaWin3.5.1`（默认禁用近距/低角度自由视角角色虚化），配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
+面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），当前支持客户端版本 `CNBetaWin3.5.1`（默认禁用近距/低角度自由视角角色虚化）。客户端连接机制与偏移基于 **ReversedRooms** 开源项目 [Storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller) 的研究成果，配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
 
 ## 下载与使用
 
@@ -51,7 +51,7 @@ zig build test
 
 连接偏移与注入机制参考自 **ReversedRooms** 与 **Xeon**（[CovenantOfDayat/storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)）。ReversedRooms 社区（Eous 使用问题请直接在本仓库提交 Issue）：
 
-- [Cecilia Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
+- [Zinni Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
 ## 开源许可
 

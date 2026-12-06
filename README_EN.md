@@ -5,7 +5,7 @@
 ![version](https://img.shields.io/badge/version-0.2.2-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.1` (close-up / low-angle camera character dithering disabled by default), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
+Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.1` (close-up / low-angle camera character dithering disabled by default). Client hooks and offsets build on open-source research by **ReversedRooms** ([Storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller)), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
 
 ## Download & Setup
 
@@ -51,7 +51,7 @@ GameDirectory/
 
 Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([CovenantOfDayat/storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
 
-- [Cecilia Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
+- [Zinni Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
 ## License
 
