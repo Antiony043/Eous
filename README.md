@@ -2,14 +2,14 @@
 
 简体中文 | [English](README_EN.md)
 
-![version](https://img.shields.io/badge/version-0.2.1-blue)
+![version](https://img.shields.io/badge/version-0.2.2-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
 面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），当前支持客户端版本 `CNBetaWin3.5.1`（默认禁用近距/低角度自由视角角色虚化），配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
 
 ## 下载与使用
 
-需要单独下载补丁时，**[点击此处前往 Releases 页面下载](https://github.com/Antiony043/Eous/releases)** `Eous-0.2.1-win-x64.zip`（Pyrois 桌面包已内置，无需重复下载）。
+需要单独下载补丁时，**[点击此处前往 Releases 页面下载](https://github.com/Antiony043/Eous/releases)** `Eous-0.2.2-win-x64.zip`（Pyrois 桌面包已内置，无需重复下载）。
 
 1. 解压获得 `Eous.exe` 与 `Corona.dll`。
 2. 将这两个文件复制到 `CNBetaWin3.5.1` 游戏目录，与 `ZenlessZoneZeroBeta.exe` 同级（如果使用 Pyrois 桌面端，可直接在界面点 **安装补丁到游戏目录**）。
