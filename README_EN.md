@@ -5,7 +5,7 @@
 ![version](https://img.shields.io/badge/version-0.2.2-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.1` (close-up / low-angle camera character dithering disabled by default). Client hooks and offsets build on open-source research by **ReversedRooms** ([Storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller)), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
+Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.1` (close-up / low-angle camera character dithering disabled by default). Client hooks and offsets build on open-source research by **ReversedRooms** ([Glider](https://git.xeondev.com/RiduTimes/glider)), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
 
 ## Download & Setup
 
@@ -18,7 +18,7 @@ Download `Eous-0.2.2-win-x64.zip` from the **[Releases page](https://github.com/
 
 ## Building from Source
 
-Requires Zig `0.17.0` (`.zigversion`): [Windows x86_64](https://ziglang.org/download/0.17.0/zig-x86_64-windows-0.17.0.zip) · [All builds](https://ziglang.org/download/).
+Requires Zig `0.17.1` (`.zigversion`): [Windows x86_64](https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip) · [All builds](https://ziglang.org/download/).
 
 ```powershell
 zig version
@@ -49,9 +49,9 @@ GameDirectory/
 
 > **Note:** Eous is independently maintained. The author is **not** a member of or affiliated with ReversedRooms.
 
-Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([CovenantOfDayat/storyteller](https://git.xeondev.com/CovenantOfDayat/storyteller) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
+Connection hooks and offsets reference **ReversedRooms** and **Xeon** ([RiduTimes/glider](https://git.xeondev.com/RiduTimes/glider) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)). ReversedRooms channels (please report Eous issues in this repository):
 
-- [Zinni Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
+- [Zigie Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
 ## License
 
