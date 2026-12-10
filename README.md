@@ -2,14 +2,14 @@
 
 简体中文 | [English](README_EN.md)
 
-![version](https://img.shields.io/badge/version-0.2.3-blue)
+![version](https://img.shields.io/badge/version-0.2.4-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），当前支持客户端版本 `CNBetaWin3.5.1`（默认禁用近距/低角度自由视角角色虚化）。客户端连接机制与偏移基于 **ReversedRooms** 开源项目 [Glider](https://git.xeondev.com/RiduTimes/glider) 的研究成果，配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
+面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），当前支持客户端版本 `CNBetaWin3.5.1`（默认禁用近距/低角度自由视角角色虚化）。客户端连接机制与偏移基于 **ReversedRooms** 开源项目的研究成果（上游仓库与固定提交见 [THIRD_PARTY.md](THIRD_PARTY.md)），配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
 
 ## 下载与使用
 
-需要单独下载补丁时，**[点击此处前往 Releases 页面下载](https://github.com/Antiony043/Eous/releases)** `Eous-0.2.3-win-x64.zip`（Pyrois 桌面包已内置，无需重复下载）。
+需要单独下载补丁时，**[点击此处前往 Releases 页面下载](https://github.com/Antiony043/Eous/releases)** `Eous-0.2.4-win-x64.zip`（Pyrois 桌面包已内置，无需重复下载）。
 
 1. 解压获得 `Eous.exe` 与 `Corona.dll`。
 2. 将这两个文件复制到 `CNBetaWin3.5.1` 游戏目录，与 `ZenlessZoneZeroBeta.exe` 同级（如果使用 Pyrois 桌面端，可直接在界面点 **安装补丁到游戏目录**）。
@@ -49,9 +49,9 @@ zig build test
 
 > **声明：** 本项目由个人独立维护，**作者并非 ReversedRooms 成员**。
 
-连接偏移与注入机制参考自 **ReversedRooms** 与 **Xeon**（[RiduTimes/glider](https://git.xeondev.com/RiduTimes/glider) · [remielle/thaumiel](https://git.xeondev.com/remielle/thaumiel)）。ReversedRooms 社区（Eous 使用问题请直接在本仓库提交 Issue）：
+连接偏移与注入机制参考自 **ReversedRooms** 与 **Xeon** 的开源研究项目（上游仓库链接与固定提交见 [THIRD_PARTY.md](THIRD_PARTY.md)）。ReversedRooms 社区（Eous 使用问题请直接在本仓库提交 Issue）：
 
-- [Zigie Discord](https://cecilia.xeondev.com) · [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
+- [ReversedRooms Discord](https://discord.xeondev.com) · [Telegram](https://t.me/reversedrooms)
 
 ## 开源许可
 
