@@ -2,14 +2,14 @@
 
 [简体中文](README.md) | English
 
-![version](https://img.shields.io/badge/version-0.2.4-blue)
+![version](https://img.shields.io/badge/version-0.2.5-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
 Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.1` (close-up / low-angle camera character dithering disabled by default). Client hooks and offsets build on open-source research by **ReversedRooms** (see [THIRD_PARTY.md](THIRD_PARTY.md) for upstream repositories and pinned commits), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
 
 ## Download & Setup
 
-Download `Eous-0.2.4-win-x64.zip` from the **[Releases page](https://github.com/Antiony043/Eous/releases)** (already bundled with the Pyrois desktop archive).
+Download `Eous-0.2.5-win-x64.zip` from the **[Releases page](https://github.com/Antiony043/Eous/releases)** (already bundled with the Pyrois desktop archive).
 
 1. Extract `Eous.exe` and `Corona.dll` from the release archive.
 2. Copy both files into your `CNBetaWin3.5.1` game folder beside `ZenlessZoneZeroBeta.exe` (in the Pyrois desktop app, you can click **Install patch to game folder** instead).
@@ -30,7 +30,7 @@ Compiled binaries appear in `zig-out/bin/`. Tests run against local stubs withou
 
 ## Optional Overrides (`eous/`)
 
-Default connection settings (`http://127.0.0.1:20100`) are compiled into [src/defaults.zig](src/defaults.zig). Create `<game_dir>/eous/` only if you need custom endpoints or RSA public keys:
+Default connection settings (`http://127.0.0.1:20100`) are compiled into [src/defaults.zig](src/defaults.zig). Create `<game_dir>/eous/` only if you need custom RSA public keys or auxiliary parameters (endpoints in `server_pc.json` remain strictly locked to `http://127.0.0.1:20100`):
 
 ```text
 GameDirectory/
