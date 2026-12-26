@@ -5,7 +5,7 @@
 ![version](https://img.shields.io/badge/version-0.2.6-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），默认支持客户端版本 `CNBetaWin3.5.3`（并支持通过 `-Dclient_version=cnbeta351` 构建 `CNBetaWin3.5.1` 兼容版本，默认禁用近距/低角度自由视角角色虚化）。客户端连接机制与偏移基于 **ReversedRooms** 开源项目的研究成果（上游仓库与固定提交见 [THIRD_PARTY.md](THIRD_PARTY.md)），配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
+面向 Windows x64 的客户端配套补丁（`Eous.exe` + `Corona.dll`），支持客户端版本 `CNBetaWin3.5.3`（必选连服偏移与可选体验偏移分层，默认禁用近距/低角度自由视角角色虚化）。客户端连接机制与偏移基于 **ReversedRooms** 开源项目的研究成果（上游仓库与固定提交见 [THIRD_PARTY.md](THIRD_PARTY.md)），配合 [Pyrois](https://github.com/Antiony043/Pyrois) 与 [Phaethon](https://github.com/Antiony043/Phaethon) 本地服务端使用。
 
 ## 下载与使用
 
