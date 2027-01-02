@@ -5,7 +5,7 @@
 ![version](https://img.shields.io/badge/version-0.2.6-blue)
 ![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
 
-Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.3` (`-Dclient_version=cnbeta351` is also supported for `CNBetaWin3.5.1`; close-up / low-angle camera character dithering disabled by default). Client hooks and offsets build on open-source research by **ReversedRooms** (see [THIRD_PARTY.md](THIRD_PARTY.md) for upstream repositories and pinned commits), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
+Client companion patch (`Eous.exe` + `Corona.dll`) for Windows x64 targeting client version `CNBetaWin3.5.3` (layered required connection offsets and optional experience offsets; close-up / low-angle camera character dithering disabled by default). Client hooks and offsets build on open-source research by **ReversedRooms** (see [THIRD_PARTY.md](THIRD_PARTY.md) for upstream repositories and pinned commits), built to work with [Pyrois](https://github.com/Antiony043/Pyrois) and [Phaethon](https://github.com/Antiony043/Phaethon).
 
 ## Download & Setup
 
